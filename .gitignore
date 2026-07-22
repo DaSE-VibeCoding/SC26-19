@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.vite/
+playwright-report/
+test-results/
+
+# 本地环境配置不得提交；仅保留脱敏模板
+.env
+.env.*
+!.env.example
